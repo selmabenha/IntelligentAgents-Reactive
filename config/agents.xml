@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+
+<agents>
+	<!-- A list of agents and their behavior classes -->
+	
+	<!-- #### REACTIVE AGENTS ### -->
+	<agent name="reactive-agent">
+		<set class-path="out/production/reactive"/>
+		<set class-name="ReactiveAgent"/>
+		<set discount-factor=".85"/>
+	</agent>
+
+	<agent name="qvalue-iteration">
+		<set class-path="out/production/reactive"/>
+		<set class-name="QValueIteration"/>
+		<set discount-factor=".85"/>
+	</agent>
+	
+</agents>
